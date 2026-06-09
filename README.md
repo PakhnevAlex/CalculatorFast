@@ -42,7 +42,7 @@ npm run tauri dev
 ### 2. Клонирование репозитория
 
 ```bash
-git clone https://github.com/ku4er/calculator.git
+git clone https://github.com/PakhnevAlex/CalculatorFastr.git
 cd calculator
 ```
 

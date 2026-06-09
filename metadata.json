@@ -1,0 +1,7 @@
+{
+  "name": "PrintPriceCalculator",
+  "description": "A professional cost estimation tool for advertising production and printing services, including customizable material costs, markup coefficients, and client pricing structures.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+

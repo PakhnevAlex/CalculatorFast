@@ -1,0 +1,15 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+db-config.json
+
+# Tauri build artifacts
+src-tauri/target/
+src-tauri/gen/schemas/
+src-tauri/gen/apple/
+src-tauri/gen/android/

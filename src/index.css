@@ -1,0 +1,19 @@
+@import "tailwindcss";
+/* Уменьшение отступов для полей ввода и селектов в таблице */
+input, select {
+  line-height: 1.2;
+}
+/* Для react-select уже заданы styles, но можно дополнить */
+.react-select__control {
+  min-height: 28px !important;
+}
+.react-select__value-container {
+  padding: 0 6px !important;
+}
+.react-select__input-container {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+.react-select__indicators {
+  height: 28px !important;
+}
